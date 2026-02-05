@@ -1,1 +1,1 @@
-# Mobile data manager
+# simple C# code for Mobile data manager
